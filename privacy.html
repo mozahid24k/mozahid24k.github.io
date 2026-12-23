@@ -9,7 +9,8 @@
     .card{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:24px;box-shadow:0 4px 16px rgba(15,23,42,.04)}
     h1{margin-top:0;color:#E30613}
     h2{margin-top:22px;font-size:1.1rem}
-    a{color:#2563eb}
+    a{color:#2563eb;text-decoration:none;font-weight:600}
+    a:hover{text-decoration:underline}
   </style>
 </head>
 <body>
@@ -22,26 +23,27 @@
     <p>Nozzle readings, fuel prices, station names, payment totals, adjustments, and shift history are stored locally on your device. The app works without user accounts and does not upload your shift records to developer servers.</p>
 
     <h2>2. Camera, Microphone &amp; Optional AI Assist</h2>
-    <p>Camera (CAMERA) and Microphone (RECORD_AUDIO) are used only when you actively tap Scan Meter or Voice Input. Standard OCR and native Android speech recognition run on-device. Only if you explicitly use cloud AI Scan or web transcription fallback is a single cropped image or short audio clip transmitted over HTTPS for immediate digit recognition, and it is never saved or used for advertising.</p>
+    <p>Camera (<code>CAMERA</code>) and Microphone (<code>RECORD_AUDIO</code>) are used only when you actively tap Scan Meter or Voice Input. Standard OCR and native Android speech recognition run on-device. Only if you explicitly use cloud AI Scan or web transcription fallback is a single cropped image or short audio clip transmitted over HTTPS for immediate digit recognition, and it is never saved or used for advertising.</p>
 
-    <h2>3. Notifications</h2>
-    <p>Notification permission (POST_NOTIFICATIONS on Android 13+) is used strictly to show download alerts when you export PDF or Excel reports.</p>
+    <h2>3. Notifications &amp; Reminders</h2>
+    <p>Notification permission (<code>POST_NOTIFICATIONS</code> on Android 13+) is used to display download alerts when you export PDF or Excel reports and optional reminders for upcoming bill, document, or employee ID expiries configured in your station records.</p>
 
     <h2>4. Google AdMob Advertising</h2>
-    <p>This app uses the Google AdMob SDK to display banner, interstitial, and rewarded video ads. Google AdMob and its partners may process your Android Advertising ID (AAID), IP-derived approximate location, device diagnostics, and ad interaction events over HTTPS for ad delivery, measurement, and fraud prevention. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+    <p>This app uses the Google AdMob SDK to display banner, interstitial, and rewarded video ads. Google AdMob and its partners may process your Android Advertising ID (AAID), IP-derived approximate location, device diagnostics, and ad interaction events over HTTPS for ad delivery, measurement, and fraud prevention. See the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google Uses Information from Partner Sites or Apps</a>.</p>
 
     <h2>5. Ad Consent &amp; Controls</h2>
-    <p>Where required (including EEA, UK, and Switzerland), a consent prompt lets you choose personalized or non-personalized ads. You can adjust preferences anytime via App Info → Ad Privacy or Android Settings → Google → Ads.</p>
+    <p>Where required (including EEA, UK, and Switzerland), a consent prompt lets you manage ad privacy choices. You can adjust preferences anytime via <strong>App Info → Ad Privacy</strong> (or <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google My Ad Center</a>) and reset or delete your Advertising ID in <strong>Android Settings → Google → Ads</strong>.</p>
 
     <h2>6. Owner Google Sheet &amp; File Exports</h2>
-    <p>Any data sent to your own connected Google Sheet or shared via PDF, Excel, WhatsApp, or Email travels directly from your device to the destination you choose.</p>
+    <p>If an owner connects their own Google Sheet or exports via PDF, Excel, WhatsApp, or Email, shift reports and optional Station Ops records (such as employee names, phone numbers, ID/expiry dates, bills, and Document Vault metadata — photos remain on the device only) travel directly from your device to the destination you choose.</p>
 
     <h2>7. Age Eligibility (13+)</h2>
     <p>Reading Calculator is a business utility intended strictly for fuel station operators and staff aged 13 and older, and is not directed to children.</p>
 
-    <h2>8. Contact</h2>
+    <h2>8. Data Deletion, Updates &amp; Contact</h2>
+    <p>To delete local data, remove records inside the app, clear app storage in Android Settings, or uninstall the app. <em>Reset Defaults</em> only resets Owner Setup preferences and does not erase station records or shift history. Any data synced to a connected Google Sheet is controlled inside the owner's own Google account. We may update this policy as app features evolve.</p>
     <p>Questions or privacy requests: <a href="mailto:mozahid24k@gmail.com">mozahid24k@gmail.com</a></p>
-    <p><a href="/">← Back to Home</a></p>
+    <p><a href="./">← Back to Home</a></p>
   </div>
 </body>
 </html>
